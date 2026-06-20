@@ -1,4 +1,11 @@
 # Jewelaura
+Developed a fast, responsive jewellery website using WordPress with a low-code/no-code approach.
+Built the project for the first time using WordPress, learning and applying themes and plugins effectively.
+Implemented eCommerce functionality using WooCommerce, including product listings and payment
+integration.Developed locally using XAMPP and managed the project using GitHub for version control.
+Focused on user-friendly design, performance, and interactivity without writing custom backend code. 
+
+Tech Stack: WordPress, WooCommerce, XAMPP, PHP, MySQL, GitHub
 
 Jewelaura is a low-code jewellery website developed using WordPress.
 
